@@ -1,0 +1,27 @@
+{
+  "name": "youtube-channel-optimizer",
+  "displayName": "YouTube Channel Optimizer - Ryze",
+  "version": "1.0.0",
+  "description": "Helps you improve a YouTube channel step by step: a review of the channel page, titles, descriptions and chapters from your transcript, outlines for longer videos, scripts for YouTube Shorts and a review of your YouTube Studio numbers. A check before publishing covers rights, audience, AI use, visibility and time. Works with pasted text, files or a YouTube connector you choose. Nothing is changed or published without your approval of the exact text.",
+  "author": {
+    "name": "MediaRyze",
+    "url": "https://github.com/MediaRyze"
+  },
+  "homepage": "https://github.com/MediaRyze/youtube-channel-optimizer",
+  "repository": "https://github.com/MediaRyze/youtube-channel-optimizer",
+  "privacyPolicyUrl": "https://github.com/MediaRyze/youtube-channel-optimizer/blob/main/PRIVACY.md",
+  "supportUrl": "https://github.com/MediaRyze/youtube-channel-optimizer/issues",
+  "documentationUrl": "https://github.com/MediaRyze/youtube-channel-optimizer#readme",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "youtube",
+    "youtube-shorts",
+    "video-titles",
+    "video-script",
+    "channel-review",
+    "youtube-analytics",
+    "content-creation"
+  ],
+  "skills": "./skills"
+}
